@@ -3,7 +3,7 @@
 Publish and receive messages from Node.js applications and agents. Requires Node.js 24.
 
 ```sh
-npm install https://github.com/neonexia/neond-sdk/releases/download/v0.1.4/neond-sdk-0.1.4.tgz
+npm install https://github.com/neonexia/neond-sdk/releases/download/v0.1.6/neond-sdk-0.1.6.tgz
 ```
 
 ## Send and receive text
@@ -11,7 +11,7 @@ npm install https://github.com/neonexia/neond-sdk/releases/download/v0.1.4/neond
 Start NeonD, then create a namespace and send a message using the SDK:
 
 ```js
-import { connect } from '@alini/messaging-core';
+import { connect } from '@neonexia/neond-sdk';
 
 const client = await connect({
   gatewayUrl: 'ws://127.0.0.1:8092',
@@ -71,15 +71,17 @@ after replay reaches the newest message; they do not finish by themselves.
 ## Releases
 
 Built JavaScript, TypeScript declarations and the Apache-2.0 license are included.
-The import name remains `@alini/messaging-core`. SDK 0.1.4 is qualified with NeonD
-`ghcr.io/neonexia/neond:0.1.0-alpha.3`.
+SDK 0.1.6 uses `@neonexia/neond-sdk` and works with NeonD alpha.5.
+Upgrade from 0.1.5 by replacing `@alini/messaging-core` imports and dependency
+entries with `@neonexia/neond-sdk`. API and wire behavior are unchanged;
+runtime images and their bundled SDKs are unchanged.
 
-[Documentation](https://neonexia.github.io/neond/) · [Matching source archives and notices](https://github.com/neonexia/neond-sdk/releases/tag/v0.1.4)
+[Documentation](https://neonexia.github.io/neond/) · [Matching source archives and notices](https://github.com/neonexia/neond-sdk/releases/tag/v0.1.6)
 
 
 ## Admin CLI
 
-The same [release downloads](https://github.com/neonexia/neond-sdk/releases/tag/v0.1.4)
+The [runtime release downloads](https://github.com/neonexia/neond-sdk/releases/tag/v0.1.0-alpha.5)
 include standalone `neond` binaries for macOS and Linux on ARM64 and AMD64. Verify
 SHA256SUMS, unpack the matching archive and install `neond` on PATH.
 

@@ -1,4 +1,4 @@
-import { connect } from '@alini/messaging-core';
+import { connect } from '@neonexia/neond-sdk';
 
 const client = await connect({
   gatewayUrl: process.env.NEOND_GATEWAY_URL ?? 'ws://127.0.0.1:8092',

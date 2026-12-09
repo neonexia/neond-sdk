@@ -71,17 +71,17 @@ after replay reaches the newest message; they do not finish by themselves.
 ## Releases
 
 Built JavaScript, TypeScript declarations and the Apache-2.0 license are included.
-SDK 0.1.6 uses `@neonexia/neond-sdk` and works with NeonD alpha.5.
+SDK 0.1.6 uses `@neonexia/neond-sdk` and works with NeonD alpha.5 and alpha.6.
 Upgrade from 0.1.5 by replacing `@alini/messaging-core` imports and dependency
 entries with `@neonexia/neond-sdk`. API and wire behavior are unchanged;
-runtime images and their bundled SDKs are unchanged.
+Alpha.6 bundles SDK 0.1.6; existing alpha.5 images retain SDK 0.1.5.
 
 [Documentation](https://neonexia.github.io/neond/) · [Matching source archives and notices](https://github.com/neonexia/neond-sdk/releases/tag/v0.1.6)
 
 
 ## Admin CLI
 
-The [runtime release downloads](https://github.com/neonexia/neond-sdk/releases/tag/v0.1.0-alpha.5)
+The [runtime release downloads](https://github.com/neonexia/neond-sdk/releases/tag/v0.1.0-alpha.6)
 include standalone `neond` binaries for macOS and Linux on ARM64 and AMD64. Verify
 SHA256SUMS, unpack the matching archive and install `neond` on PATH.
 
